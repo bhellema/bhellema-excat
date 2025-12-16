@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-industrial",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2025-12-16T03:30:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://industrial.sherwin-williams.com/",
+    "originPage": "Industrial coatings division homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "industrial-division",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "heading + paragraph",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "industrial or technical homepages",
+      "division or department landing pages",
+      "corporate section introductions with background images"
+    ],
+    "notSuitableFor": [
+      "blog posts",
+      "product detail pages",
+      "pages without hero images"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2025-12-16T03:30:00.000Z"
+  }
+}

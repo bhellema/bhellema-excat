@@ -1,0 +1,72 @@
+.cards-division > ul {
+  list-style: none;
+  margin: 40px 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.cards-division > ul > li {
+  background-color: #fff;
+}
+
+.cards-division .cards-division-card-image {
+  line-height: 0;
+}
+
+.cards-division > ul > li img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.cards-division .cards-division-card-body {
+  padding: 16px 0;
+  text-align: center;
+}
+
+.cards-division .cards-division-card-body strong {
+  display: block;
+  margin-bottom: 10px;
+  min-height: 64px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.cards-division .cards-division-card-body strong a {
+  color: #0069af;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.33;
+}
+
+.cards-division .cards-division-card-body strong a:hover {
+  text-decoration: underline;
+}
+
+.cards-division .cards-division-card-body p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 20px;
+  color: #222;
+  font-weight: 400;
+}
+
+@media (width >= 768px) {
+  .cards-division > ul {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+@media (width >= 1024px) {
+  .cards-division > ul {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin: 50px 0;
+  }
+}

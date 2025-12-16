@@ -1,0 +1,25 @@
+{
+  "templates": [
+    {
+      "name": "industrial-division-homepage",
+      "description": "Template for industrial division homepage with hero and division cards",
+      "sourceExample": "https://industrial.sherwin-williams.com/",
+      "structure": [
+        {
+          "section": 1,
+          "blockType": "hero-industrial",
+          "parser": "parseHeroIndustrial"
+        },
+        {
+          "section": 2,
+          "blockType": "cards-division",
+          "parser": "parseCardsDivision"
+        }
+      ],
+      "metadata": {
+        "required": ["title", "description"],
+        "optional": ["robots", "divisionTitle", "regionTitle"]
+      }
+    }
+  ]
+}
