@@ -1,0 +1,40 @@
+{
+  "variantName": "cards-division",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2025-12-16T03:30:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://industrial.sherwin-williams.com/",
+    "originPage": "Industrial coatings division homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "division",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + description",
+    "buttonCount": 0,
+    "imageCount": 8
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "division or department grids",
+      "product category listings",
+      "service area showcases",
+      "any grid of linked items with images"
+    ],
+    "notSuitableFor": [
+      "blog post listings",
+      "team member grids",
+      "testimonial cards"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2025-12-16T03:30:00.000Z"
+  }
+}
